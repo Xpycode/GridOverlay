@@ -7,3 +7,5 @@ The [README](README.md) contains the supported build and hostless check commands
 Inspect the saved image before claiming a capture mode works. Running the screenshot utility or a real Carbon shortcut test can affect the active login. Use the hidden Atlas helper for live checks and the isolated picker and shortcut driver for automated checks.
 
 Use the shared Directions commands at `/Users/sim/ProgrammingProjects/0-DIRECTIONS/__DIRECTIONS/commands`. The current [project state](docs/PROJECT_STATE.md) links the selected plan.
+
+Repo/git: https://github.com/Xpycode/GridOverlay (public, `main`). Build outputs in `04_Exports/` are not tracked.

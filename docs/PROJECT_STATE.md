@@ -13,6 +13,8 @@ Last updated December 18, 2026. Phase · Build.
 
 ## Recent
 
+- December 18 · The project now has Git history on the public repository [Xpycode/GridOverlay](https://github.com/Xpycode/GridOverlay). Build outputs in `04_Exports/` remain untracked.
+
 - December 18 · The user confirmed faster layout switching in 0.2.4 (6).
 
 - December 18 · The user confirmed recording, clearing and resetting Next Grid on 0.2.3 (5), and reported intermittent delays when switching layouts.
