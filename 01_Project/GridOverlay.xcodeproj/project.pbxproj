@@ -1,0 +1,418 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		09B76A32E168E2ADA0B52F65 /* GuidePickerExclusion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 233A7B5AE8A33C0FE7A71DBE /* GuidePickerExclusion.swift */; };
+		3A97B73474D254BC51E8F489 /* GridOverlay.icns in Resources */ = {isa = PBXBuildFile; fileRef = 890B57B91197728324A33F5E /* GridOverlay.icns */; };
+		4BC21F75AB8116C2DD8D4D03 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDD0E6E9F666FB7F7FFFAB95 /* main.swift */; };
+		56BE7B58F1D2F3B965D15648 /* CycleIndicator.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0662F10D1FC599E140F4970 /* CycleIndicator.swift */; };
+		6688A97E83D872E190C402C3 /* ShortcutBinding.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96D8112587D9E488963167EF /* ShortcutBinding.swift */; };
+		94A3DAF9CE2EA5FB46ADFAAF /* ShortcutPane.swift in Sources */ = {isa = PBXBuildFile; fileRef = F46C6423B37752027809A1D9 /* ShortcutPane.swift */; };
+		ACF3E62E70E50DD1778F6C64 /* GridSettingsController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C23611EF327B74D091400C3 /* GridSettingsController.swift */; };
+		B918799C7F27BFE469433535 /* GuideStrip.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAF9FE538E1DC66142BCC485 /* GuideStrip.swift */; };
+		B9259BE0395213263306EE5E /* NativeCapture.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4117F3CFE5330936E8319E4 /* NativeCapture.swift */; };
+		CAABB59928F82AFF118595F2 /* AppearanceSettingsPane.swift in Sources */ = {isa = PBXBuildFile; fileRef = F205E67DC5C45C5DD64F2087 /* AppearanceSettingsPane.swift */; };
+		CFE1CE7DFB41AAB6F5953EB2 /* GridSettingsPane.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF27B5CF7A1D538D9FB51244 /* GridSettingsPane.swift */; };
+		DE7193D1F8657997564F915F /* GridLineColor.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD4351976AC3CABEAEAD8C4F /* GridLineColor.swift */; };
+		E2CA25EF050C9508FC135698 /* OverlayController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B80671D60E077641D8CB6CF5 /* OverlayController.swift */; };
+		E71E62E8FB75B1ED05F75DB0 /* GridRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06852C8634DDA11D86820DAB /* GridRenderer.swift */; };
+		F1A439BF16DFFB637FF5AE93 /* GridStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77AFBA3279EEF634CAD59BBC /* GridStore.swift */; };
+		F3F46D09399D5D2A5D444BD2 /* GridShortcut.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB94C5F1E872F8A05E62D765 /* GridShortcut.swift */; };
+		F4588866260E51E6861948CB /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9A6CA6B8404A6312097BF43 /* AppDelegate.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		06852C8634DDA11D86820DAB /* GridRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GridRenderer.swift; sourceTree = "<group>"; };
+		233A7B5AE8A33C0FE7A71DBE /* GuidePickerExclusion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuidePickerExclusion.swift; sourceTree = "<group>"; };
+		624BD5FA648FDF1228498D0E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		77AFBA3279EEF634CAD59BBC /* GridStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GridStore.swift; sourceTree = "<group>"; };
+		890B57B91197728324A33F5E /* GridOverlay.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = GridOverlay.icns; sourceTree = "<group>"; };
+		8C23611EF327B74D091400C3 /* GridSettingsController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GridSettingsController.swift; sourceTree = "<group>"; };
+		96D8112587D9E488963167EF /* ShortcutBinding.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShortcutBinding.swift; sourceTree = "<group>"; };
+		A4117F3CFE5330936E8319E4 /* NativeCapture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeCapture.swift; sourceTree = "<group>"; };
+		AAF9FE538E1DC66142BCC485 /* GuideStrip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuideStrip.swift; sourceTree = "<group>"; };
+		AB2994D2BD6EC508B25E585F /* GridOverlay.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GridOverlay.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AB94C5F1E872F8A05E62D765 /* GridShortcut.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GridShortcut.swift; sourceTree = "<group>"; };
+		B80671D60E077641D8CB6CF5 /* OverlayController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverlayController.swift; sourceTree = "<group>"; };
+		B9A6CA6B8404A6312097BF43 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		C0662F10D1FC599E140F4970 /* CycleIndicator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CycleIndicator.swift; sourceTree = "<group>"; };
+		CD4351976AC3CABEAEAD8C4F /* GridLineColor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GridLineColor.swift; sourceTree = "<group>"; };
+		CDD0E6E9F666FB7F7FFFAB95 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		CF27B5CF7A1D538D9FB51244 /* GridSettingsPane.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GridSettingsPane.swift; sourceTree = "<group>"; };
+		F205E67DC5C45C5DD64F2087 /* AppearanceSettingsPane.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppearanceSettingsPane.swift; sourceTree = "<group>"; };
+		F46C6423B37752027809A1D9 /* ShortcutPane.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShortcutPane.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0B5DF7F58CB171F90D57029E /* Shortcut */ = {
+			isa = PBXGroup;
+			children = (
+				AB94C5F1E872F8A05E62D765 /* GridShortcut.swift */,
+				96D8112587D9E488963167EF /* ShortcutBinding.swift */,
+				F46C6423B37752027809A1D9 /* ShortcutPane.swift */,
+			);
+			path = Shortcut;
+			sourceTree = "<group>";
+		};
+		16B04560A9F07374520706C3 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				B9A6CA6B8404A6312097BF43 /* AppDelegate.swift */,
+				C0662F10D1FC599E140F4970 /* CycleIndicator.swift */,
+				233A7B5AE8A33C0FE7A71DBE /* GuidePickerExclusion.swift */,
+				AAF9FE538E1DC66142BCC485 /* GuideStrip.swift */,
+				CDD0E6E9F666FB7F7FFFAB95 /* main.swift */,
+				B80671D60E077641D8CB6CF5 /* OverlayController.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		6BB09DCB444A5AA616309017 /* Grid */ = {
+			isa = PBXGroup;
+			children = (
+				CD4351976AC3CABEAEAD8C4F /* GridLineColor.swift */,
+				06852C8634DDA11D86820DAB /* GridRenderer.swift */,
+				77AFBA3279EEF634CAD59BBC /* GridStore.swift */,
+			);
+			path = Grid;
+			sourceTree = "<group>";
+		};
+		7F91BCD8095F07786687E732 = {
+			isa = PBXGroup;
+			children = (
+				C18D702F43B9A4840C419654 /* GridOverlay */,
+				A9EFC65309094E4819B5F21B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A9EFC65309094E4819B5F21B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AB2994D2BD6EC508B25E585F /* GridOverlay.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C18D702F43B9A4840C419654 /* GridOverlay */ = {
+			isa = PBXGroup;
+			children = (
+				16B04560A9F07374520706C3 /* App */,
+				F13E99010DCA10B2C90753B1 /* Capture */,
+				6BB09DCB444A5AA616309017 /* Grid */,
+				CB8DE8337AC070AFDA4C500F /* Resources */,
+				C30BC77C97A5B3DF4FC6F08C /* Settings */,
+				0B5DF7F58CB171F90D57029E /* Shortcut */,
+			);
+			path = GridOverlay;
+			sourceTree = "<group>";
+		};
+		C30BC77C97A5B3DF4FC6F08C /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				F205E67DC5C45C5DD64F2087 /* AppearanceSettingsPane.swift */,
+				8C23611EF327B74D091400C3 /* GridSettingsController.swift */,
+				CF27B5CF7A1D538D9FB51244 /* GridSettingsPane.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		CB8DE8337AC070AFDA4C500F /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				890B57B91197728324A33F5E /* GridOverlay.icns */,
+				624BD5FA648FDF1228498D0E /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		F13E99010DCA10B2C90753B1 /* Capture */ = {
+			isa = PBXGroup;
+			children = (
+				A4117F3CFE5330936E8319E4 /* NativeCapture.swift */,
+			);
+			path = Capture;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		07853D35A4596D24E430D8F7 /* GridOverlay */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 73D11ACEB0333BFE8350087A /* Build configuration list for PBXNativeTarget "GridOverlay" */;
+			buildPhases = (
+				CA78775C381BC0FB3ACDE91A /* Sources */,
+				59F41A60FB2EB3959E4F370C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GridOverlay;
+			packageProductDependencies = (
+			);
+			productName = GridOverlay;
+			productReference = AB2994D2BD6EC508B25E585F /* GridOverlay.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BEEE9C95BD835135B08F4AEB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					07853D35A4596D24E430D8F7 = {
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = A0F8D3E14CC18DB76DB50D37 /* Build configuration list for PBXProject "GridOverlay" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 7F91BCD8095F07786687E732;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A9EFC65309094E4819B5F21B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				07853D35A4596D24E430D8F7 /* GridOverlay */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		59F41A60FB2EB3959E4F370C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3A97B73474D254BC51E8F489 /* GridOverlay.icns in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		CA78775C381BC0FB3ACDE91A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F4588866260E51E6861948CB /* AppDelegate.swift in Sources */,
+				CAABB59928F82AFF118595F2 /* AppearanceSettingsPane.swift in Sources */,
+				56BE7B58F1D2F3B965D15648 /* CycleIndicator.swift in Sources */,
+				DE7193D1F8657997564F915F /* GridLineColor.swift in Sources */,
+				E71E62E8FB75B1ED05F75DB0 /* GridRenderer.swift in Sources */,
+				ACF3E62E70E50DD1778F6C64 /* GridSettingsController.swift in Sources */,
+				CFE1CE7DFB41AAB6F5953EB2 /* GridSettingsPane.swift in Sources */,
+				F3F46D09399D5D2A5D444BD2 /* GridShortcut.swift in Sources */,
+				F1A439BF16DFFB637FF5AE93 /* GridStore.swift in Sources */,
+				09B76A32E168E2ADA0B52F65 /* GuidePickerExclusion.swift in Sources */,
+				B918799C7F27BFE469433535 /* GuideStrip.swift in Sources */,
+				B9259BE0395213263306EE5E /* NativeCapture.swift in Sources */,
+				E2CA25EF050C9508FC135698 /* OverlayController.swift in Sources */,
+				6688A97E83D872E190C402C3 /* ShortcutBinding.swift in Sources */,
+				94A3DAF9CE2EA5FB46ADFAAF /* ShortcutPane.swift in Sources */,
+				4BC21F75AB8116C2DD8D4D03 /* main.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		8DC6572589CC6BA01E25419E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		BB7445DB96AE6CE4EC1534FA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 6;
+				INFOPLIST_FILE = GridOverlay/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.2.4;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lucesumbrarum.GridOverlay;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		C3DCF49714738BA7C4C6EE46 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		FFA6DFEC85C974A9CA7ABD0C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 6;
+				INFOPLIST_FILE = GridOverlay/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.2.4;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lucesumbrarum.GridOverlay;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		73D11ACEB0333BFE8350087A /* Build configuration list for PBXNativeTarget "GridOverlay" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FFA6DFEC85C974A9CA7ABD0C /* Debug */,
+				BB7445DB96AE6CE4EC1534FA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A0F8D3E14CC18DB76DB50D37 /* Build configuration list for PBXProject "GridOverlay" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8DC6572589CC6BA01E25419E /* Debug */,
+				C3DCF49714738BA7C4C6EE46 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BEEE9C95BD835135B08F4AEB /* Project object */;
+}

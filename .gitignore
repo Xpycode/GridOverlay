@@ -1,0 +1,8 @@
+.DS_Store
+xcuserdata/
+*.xcuserstate
+04_Exports/
+.build/
+.fastembed_cache/
+.claude/settings.local.json
+*.sync-conflict-*
